@@ -23,9 +23,9 @@ import os
 import sys
 
 ENTRY = 'Simmer 750ml chicken stock 15m with ginger and shiitake, whisk in 2 tbsp miso, 1 tbsp soy and 1 tsp peanut butter for silk, cook 90g fresh noodles 2m, top with jammy egg, scallions and chilli crisp.'
-LIMIT = 200
+LIMIT = 200  # bounty character limit
 REQUIRED = ['750ml', '15m', 'miso', 'soy', 'peanut butter', '90g fresh noodles 2m', 'jammy egg', 'chilli crisp']
-BANNED = []
+BANNED = []  # no banned terms for this bounty
 
 
 def check(entry):
